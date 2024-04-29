@@ -1,0 +1,15 @@
+Detailed here is the minimum setup required for your workspace to visualise and begin using your maps.
+
+```sh
+mkdir -p ~/ros2_ws/src
+cd  ~/ros2_ws/src
+git clone https://github.com/LCAS/environment_common
+git clone https://github.com/LCAS/topological_navigation
+ 
+cd  ~/ros2_ws/
+colcon build
+source ~/ros2/install/setup.bash
+ 
+export TMAP_FILE='enter/file/path.tmap2.yaml'
+ros2 launch environment_common enviornment.launch.py
+```
