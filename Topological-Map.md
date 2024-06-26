@@ -4,6 +4,8 @@ This page details the topological map, what it is used for, and some relevant de
 
 # properties
 
+Edges: these are uni-directional. For a bi-directional edge, you will need to include another edge with inverted origin and destination.
+
 # format
 
 # Creation by Hand
