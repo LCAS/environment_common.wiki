@@ -79,7 +79,7 @@ For each node in your map, you must then must then create a [NODE](https://githu
 
 3. Edges:
 
-At the end of the node section, needs to be an edges tag. Each node may have a collection of edges which a robot can use to leave the node and travel to other nodes. If the node has no edges, you can include the [EMPTY EDGEES] section (https://github.com/LCAS/environment_common/blob/30f18b2b334a093f65fd98a18e4e631d56505a17/environment_common/convertors/templating/tmap.py#L56). 
+At the end of the node section, needs to be an edges tag. Each node may have a collection of edges which a robot can use to leave the node and travel to other nodes. If the node has no edges, you can include the [EMPTY EDGEES](https://github.com/LCAS/environment_common/blob/30f18b2b334a093f65fd98a18e4e631d56505a17/environment_common/convertors/templating/tmap.py#L56) section.
 
 ```yaml
     edges: []
