@@ -15,7 +15,7 @@ A topological map is made up of a series of sections in a single YAML file.
 
 Your map will be made of a collection of nodes, and edges connecting them together into a network.
 
-1. Opening:
+## 1. Opening:
 The map file begins with the opening, this contains meta information such as where the map is, when it was updated, and what name it should be referenced by.
 
 Begin your file by including the [OPENING](https://github.com/LCAS/environment_common/blob/30f18b2b334a093f65fd98a18e4e631d56505a17/environment_common/convertors/templating/tmap.py#L5) section. Fill in the gen_time, and location f-strings with relevent details.
@@ -40,7 +40,7 @@ transformation:
     z: 0.0
 ```
 
-2. Nodes:
+## 2. Nodes:
 
 To begin this section, you must start with the node list opening. The final line of the opening in the associated link includes the beginning of the nodes section.
 
@@ -77,7 +77,7 @@ For each node in your map, you must then must then create a [NODE](https://githu
     verts: *{vert}
 ```
 
-3. Edges:
+## 3. Edges:
 
 At the end of the node section, needs to be an edges tag. Each node may have a collection of edges which a robot can use to leave the node and travel to other nodes. If the node has no edges, you can include the [EMPTY EDGEES](https://github.com/LCAS/environment_common/blob/30f18b2b334a093f65fd98a18e4e631d56505a17/environment_common/convertors/templating/tmap.py#L56) section.
 
@@ -113,7 +113,7 @@ In this block, the name fstring must refer to the node hosting this edge, and th
       restrictions_runtime: obstacleFree_1
 ```
 
-4. End:
+## 4. Verts:
 
 Finally, once all the nodes have been included and all the edges are assigned attached to each node, the closing must be included. Begin with a verts opening.
 
